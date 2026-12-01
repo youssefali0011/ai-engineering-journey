@@ -1,2 +1,2 @@
 # ai-engineering-journey
-My AI Engineering learning log, Python practice, and applied AI projects.
+> Documenting my journey in AI Engineering — Python, REST APIs, LLMs, and applied projects.
